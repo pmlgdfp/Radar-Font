@@ -8,6 +8,16 @@ A radar font for EuroScope.
 
 *An aircraft passing on the radar, with the letters at twice their size.*
 
+## Install and use, in short
+
+1. Close EuroScope.
+2. Open [`Radar-Font-Setup.exe`](download/Radar-Font-Setup.exe?raw=true). Or, by hand: right-click **EuroScope.ttf** > **Install for all users**.
+3. If Windows asks whether to replace the existing font, press **Yes**.
+4. Open EuroScope. If the font does not change, restart the computer.
+5. Open the radar and look at a zero: it must not have a line inside.
+
+## Introduction
+
 ### What it is
 
 **Radar Font** is a radar font: upright, thin and with a plain zero, easy to read in small sizes.
