@@ -1,0 +1,75 @@
+# Radar Font
+
+A radar font for EuroScope.
+
+**English** · [Português](README.pt.md) · [Download](download) · [Manual in PDF](manual/Radar-Font-Manual-EN.pdf)
+
+![Radar Font](images/z-font.png)
+
+### What it is
+
+**Radar Font** is a radar font: upright, thin and with a plain zero, easy to read in small sizes.
+
+### What it is for
+
+- Labels and lists that are easier to read.
+- Use the same font in other programs.
+
+### What you need
+
+- EuroScope 3.2 (Windows) with the package of your vACC working.
+
+## Installation
+
+### What there is to download
+
+Everything is on the project page, in the folder [`download`](download). Choose **one** of these files:
+
+| File | What it is for |
+|---|---|
+| [`Radar-Font-Setup.exe`](download/Radar-Font-Setup.exe?raw=true) | Installer. This is the easiest way. |
+| [`Radar-Font.zip`](download/Radar-Font.zip?raw=true) | Everything in a folder, with this manual and the licences. |
+| [`EuroScope.ttf`](download/EuroScope.ttf?raw=true) | The font with the name used by EuroScope. It replaces the original one. |
+| [`Radar-Font.ttf`](download/Radar-Font.ttf?raw=true) | The same font, with its own name, for other programs. |
+| [`Radar-Font.woff2`](download/Radar-Font.woff2?raw=true) | For web pages. |
+| [`Radar-Font.bdf`](download/Radar-Font.bdf?raw=true) | For programs that use bitmap fonts. |
+
+### Step by step
+
+1. Close EuroScope.
+2. Open **Radar-Font-Setup.exe**. Or, by hand: right-click **EuroScope.ttf** > **Install for all users**.
+3. If Windows asks whether to replace the existing font, press **Yes**.
+4. Open EuroScope. If the font does not change, restart the computer.
+
+### Removing
+
+In **Settings** > **Personalization** > **Fonts**, delete the font. Installing EuroScope again brings back the original one.
+
+## On the radar
+
+### The font
+
+![The font](images/z-font-numbered.png)
+
+## Step by step
+
+### Checking it
+
+1. Open the radar and look at a zero: it must not have a line inside.
+2. If the labels do not change, also use the project **Radar-Labels**.
+
+## If something goes wrong
+
+| Problem | What to do |
+|---|---|
+| Windows does not let you open the file. | Right-click the file > **Properties** > tick **Unblock** > **OK**. |
+
+If none of this helps, open an **Issue** on the project page (https://github.com/pmlgdfp/Radar-Font/issues).
+
+## Source code
+
+The font files are in [`font`](font). `Radar-Font.bdf` has the dots of each letter and opens in any font editor.
+
+## Licence
+
+SIL Open Font License 1.1: [LICENSE](LICENSE). The work of other people is in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). For flight simulation only.
