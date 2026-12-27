@@ -4,7 +4,9 @@ A radar font for EuroScope.
 
 **English** · [Português](README.pt.md) · [Download](download) · [Manual in PDF](manual/Radar-Font-Manual-EN.pdf)
 
-![Radar Font](images/z-font.png)
+![Radar Font](images/font-aircraft.gif)
+
+*An aircraft passing on the radar, with the letters at twice their size.*
 
 ### What it is
 
@@ -47,9 +49,31 @@ In **Settings** > **Personalization** > **Fonts**, delete the font. Installing E
 
 ## On the radar
 
-### The font
+### The aircraft with its label, up close
 
-![The font](images/z-font-numbered.png)
+![The aircraft with its label, up close](images/font-label-numbered.png)
+
+### Several flights on the radar
+
+![Several flights on the radar](images/font-radar-numbered.png)
+
+### All the letters
+
+![All the letters](images/z-font-numbered.png)
+
+### What the label says
+
+| What you see | Meaning |
+|---|---|
+| **TAP1943** | Callsign of the flight. |
+| **A21N** | Aircraft type. |
+| **095** | Present level, in hundreds of feet. |
+| Arrow | Up is climbing, down is descending. |
+| **340** | Cleared level. |
+| **N215** | Speed, in knots. |
+| **ADORO** | Next point. |
+| **19** | Indicated airspeed, in tens of knots. |
+| Circle, dots and line | The aircraft, where it has been and where it will be in two minutes. |
 
 ## Step by step
 

@@ -4,7 +4,9 @@ Uma letra de radar para o EuroScope.
 
 [English](README.md) · **Português** · [Descarregar](download) · [Manual em PDF](manual/Radar-Font-Manual-PT.pdf)
 
-![Radar Font](images/z-font.png)
+![Radar Font](images/font-aircraft.gif)
+
+*Um avião a passar no radar, com a letra ao dobro do tamanho.*
 
 ### O que é
 
@@ -47,9 +49,31 @@ Em **Definições** > **Personalização** > **Tipos de letra**, apaga a letra. 
 
 ## No radar
 
-### A letra
+### O avião com a etiqueta, de perto
 
-![A letra](images/z-font-numbered.png)
+![O avião com a etiqueta, de perto](images/font-label-numbered.png)
+
+### Vários voos no radar
+
+![Vários voos no radar](images/font-radar-numbered.png)
+
+### Todas as letras
+
+![Todas as letras](images/z-font-numbered.png)
+
+### O que diz a etiqueta
+
+| O que se vê | Significado |
+|---|---|
+| **TAP1943** | Indicativo do voo. |
+| **A21N** | Tipo de avião. |
+| **095** | Nível a que está agora, em centenas de pés. |
+| Seta | Para cima está a subir, para baixo está a descer. |
+| **340** | Nível autorizado. |
+| **N215** | Velocidade, em nós. |
+| **ADORO** | Ponto seguinte. |
+| **19** | Velocidade indicada, em dezenas de nós. |
+| Círculo, pontos e linha | O avião, por onde passou e onde vai estar daqui a dois minutos. |
 
 ## Passo a passo
 
