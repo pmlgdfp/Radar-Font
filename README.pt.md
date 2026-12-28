@@ -10,11 +10,11 @@ Uma letra de radar para o EuroScope.
 
 ## Instalar e usar, em resumo
 
-1. Fecha o EuroScope.
-2. Abre [`Radar-Font-Setup.exe`](download/Radar-Font-Setup.exe?raw=true). Ou, à mão: botão direito em **EuroScope.ttf** > **Instalar para todos os utilizadores**.
-3. Se o Windows perguntar se queres substituir a letra que já existe, carrega em **Sim**.
-4. Abre o EuroScope. Se a letra não mudar, reinicia o computador.
-5. Abre o radar e olha para um zero: não pode ter traço no meio.
+1. Descarrega [`Radar-Font-Quick.exe`](download/Radar-Font-Quick.exe?raw=true), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
+2. Quando disser **Feito**, abre o EuroScope. Se a letra não mudar, reinicia o computador.
+3. Abre o radar e olha para um zero: não pode ter traço no meio.
+
+Também há o instalador normal, o `.zip` e os ficheiros soltos: está tudo em [Instalar](#instalar).
 
 ## Introdução
 
@@ -39,14 +39,21 @@ Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um*
 
 | Ficheiro | Para que serve |
 |---|---|
-| [`Radar-Font-Setup.exe`](download/Radar-Font-Setup.exe?raw=true) | Instalador. É a maneira mais fácil. |
+| [`Radar-Font-Quick.exe`](download/Radar-Font-Quick.exe?raw=true) | Rápido. Dois cliques e fica pronto: encontra o EuroScope e instala, sem perguntar nada. |
+| [`Radar-Font-Setup.exe`](download/Radar-Font-Setup.exe?raw=true) | Normal. Instalador em que escolhes a pasta. |
 | [`Radar-Font.zip`](download/Radar-Font.zip?raw=true) | Tudo numa pasta, com este manual e as licenças. |
 | [`EuroScope.ttf`](download/EuroScope.ttf?raw=true) | A letra com o nome que o EuroScope usa. Substitui a dele. |
 | [`Radar-Font.ttf`](download/Radar-Font.ttf?raw=true) | A mesma letra, com nome próprio, para outros programas. |
 | [`Radar-Font.woff2`](download/Radar-Font.woff2?raw=true) | Para páginas da internet. |
 | [`Radar-Font.bdf`](download/Radar-Font.bdf?raw=true) | Para programas que usam letras de pontos. |
 
-### Passo a passo
+### Rápido
+
+1. Fecha o EuroScope.
+2. Dá dois cliques em **Radar-Font-Quick.exe** e aceita o pedido de permissão do Windows. Se o Windows disser «O Windows protegeu o PC», clica em **Mais informações** e depois em **Executar mesmo assim**: o programa não tem uma assinatura paga.
+3. Quando disser **Feito**, abre o EuroScope. Se a letra não mudar, reinicia o computador.
+
+### Normal e à mão
 
 1. Fecha o EuroScope.
 2. Abre **Radar-Font-Setup.exe**. Ou, à mão: botão direito em **EuroScope.ttf** > **Instalar para todos os utilizadores**.
@@ -103,6 +110,8 @@ Se nada disto resolver, abre um **Issue** na página do projeto (https://github.
 ## Código
 
 Os ficheiros da letra estão em [`font`](font). O `Radar-Font.bdf` tem os pontos de cada letra e abre-se em qualquer editor de letras.
+
+Os instaladores estão em [`installer`](installer) (NSIS). O [`plugon.cpp`](installer/plugon.cpp) é o que liga os plugins nos perfis do EuroScope.
 
 ## Licença
 
