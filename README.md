@@ -2,7 +2,9 @@
 
 A radar font for EuroScope.
 
-**English** · [Português](README.pt.md) · [Download](download) · [Manual in PDF](manual/Radar-Font-Manual-EN.pdf)
+**English** · [Português](README.pt.md) · [Download](https://github.com/pmlgdfp/Radar-Font/releases/latest) · [Manual in PDF](manual/Radar-Font-Manual-EN.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/Radar-Font/total?label=downloads)
 
 ![Radar Font](images/font-aircraft.gif)
 
@@ -10,7 +12,7 @@ A radar font for EuroScope.
 
 ## Install and use, in short
 
-1. Download [`Radar-Font-Quick.exe`](download/Radar-Font-Quick.exe?raw=true), close EuroScope and double-click it. It installs everything by itself.
+1. Download [`Radar-Font-Quick.exe`](https://github.com/pmlgdfp/Radar-Font/releases/latest/download/Radar-Font-Quick.exe), close EuroScope and double-click it. It installs everything by itself.
 2. When it says **Done**, open EuroScope. If the font does not change, restart the computer.
 3. Open the radar and look at a zero: it must not have a line inside.
 
@@ -35,17 +37,17 @@ There is also the normal installer, the `.zip` and the single files: see [Instal
 
 ### What there is to download
 
-Everything is on the project page, in the folder [`download`](download). Choose **one** of these files:
+Everything is on the project page, in [Releases](https://github.com/pmlgdfp/Radar-Font/releases/latest). Choose **one** of these files:
 
 | File | What it is for |
 |---|---|
-| [`Radar-Font-Quick.exe`](download/Radar-Font-Quick.exe?raw=true) | Quick. Double-click it and it is done: it finds EuroScope and installs, with no questions. |
-| [`Radar-Font-Setup.exe`](download/Radar-Font-Setup.exe?raw=true) | Normal. Installer where you choose the folder. |
-| [`Radar-Font.zip`](download/Radar-Font.zip?raw=true) | Everything in a folder, with this manual and the licences. |
-| [`EuroScope.ttf`](download/EuroScope.ttf?raw=true) | The font with the name used by EuroScope. It replaces the original one. |
-| [`Radar-Font.ttf`](download/Radar-Font.ttf?raw=true) | The same font, with its own name, for other programs. |
-| [`Radar-Font.woff2`](download/Radar-Font.woff2?raw=true) | For web pages. |
-| [`Radar-Font.bdf`](download/Radar-Font.bdf?raw=true) | For programs that use bitmap fonts. |
+| [`Radar-Font-Quick.exe`](https://github.com/pmlgdfp/Radar-Font/releases/latest/download/Radar-Font-Quick.exe) | Quick. Double-click it and it is done: it finds EuroScope and installs, with no questions. |
+| [`Radar-Font-Setup.exe`](https://github.com/pmlgdfp/Radar-Font/releases/latest/download/Radar-Font-Setup.exe) | Normal. Installer where you choose the folder. |
+| [`Radar-Font.zip`](https://github.com/pmlgdfp/Radar-Font/releases/latest/download/Radar-Font.zip) | Everything in a folder, with this manual and the licences. |
+| [`EuroScope.ttf`](https://github.com/pmlgdfp/Radar-Font/releases/latest/download/EuroScope.ttf) | The font with the name used by EuroScope. It replaces the original one. |
+| [`Radar-Font.ttf`](https://github.com/pmlgdfp/Radar-Font/releases/latest/download/Radar-Font.ttf) | The same font, with its own name, for other programs. |
+| [`Radar-Font.woff2`](https://github.com/pmlgdfp/Radar-Font/releases/latest/download/Radar-Font.woff2) | For web pages. |
+| [`Radar-Font.bdf`](https://github.com/pmlgdfp/Radar-Font/releases/latest/download/Radar-Font.bdf) | For programs that use bitmap fonts. |
 
 ### The quick way
 
