@@ -45,6 +45,7 @@ Everything is on the project page, in [Releases](https://github.com/pmlgdfp/Rada
 | [`Radar-Font-Setup.exe`](https://github.com/pmlgdfp/Radar-Font/releases/latest/download/Radar-Font-Setup.exe) | Normal. Installer where you choose the folder. |
 | [`Radar-Font.zip`](https://github.com/pmlgdfp/Radar-Font/releases/latest/download/Radar-Font.zip) | Everything in a folder, with this manual and the licences. |
 | [`EuroScope.ttf`](https://github.com/pmlgdfp/Radar-Font/releases/latest/download/EuroScope.ttf) | The font with the name used by EuroScope. It replaces the original one. |
+| [`Radar-Font.dll`](https://github.com/pmlgdfp/Radar-Font/releases/latest/download/Radar-Font.dll) | The font as a plug-in: it puts it in EuroScope with nothing to install in Windows. |
 | [`Radar-Font.ttf`](https://github.com/pmlgdfp/Radar-Font/releases/latest/download/Radar-Font.ttf) | The same font, with its own name, for other programs. |
 | [`Radar-Font.woff2`](https://github.com/pmlgdfp/Radar-Font/releases/latest/download/Radar-Font.woff2) | For web pages. |
 | [`Radar-Font.bdf`](https://github.com/pmlgdfp/Radar-Font/releases/latest/download/Radar-Font.bdf) | For programs that use bitmap fonts. |
@@ -58,9 +59,9 @@ Everything is on the project page, in [Releases](https://github.com/pmlgdfp/Rada
 ### The normal way and by hand
 
 1. Close EuroScope.
-2. Right-click **EuroScope.ttf** (not Radar-Font.ttf) > **Install for all users**. If Windows asks whether to replace the existing one, press **Yes**.
+2. Right-click **EuroScope.ttf** (not Radar-Font.ttf) > **Install**. If Windows asks whether to replace the existing one, press **Yes**.
 3. Or open **Radar-Font-Setup.exe**, which does it for you.
-4. Restart the computer (**Restart**, not **Shut down**) and open EuroScope.
+4. Open EuroScope. If the font is still the old one, restart the computer (**Restart**, not **Shut down**).
 
 ### Removing
 
@@ -101,10 +102,16 @@ In **Settings** > **Personalization** > **Fonts**, delete the font. Opening Euro
 1. Open the radar and look at a zero: it must not have a line inside.
 2. If the labels do not change, also use the project **Radar-Labels**.
 
+### As a plug-in, without installing the font
+
+1. Copy **Radar-Font.dll** to the folder of the plug-ins, for example `LPPC\Plugins`.
+2. In EuroScope: **OTHER SET** > **Plug-ins** > **Load** and choose the file.
+3. The message **Radar Font: Loaded.** appears. The labels, TopSky and Ground Radar now use this font.
+
 ### For the package of a vACC
 
-1. Add only **EuroScope.ttf** to the package. The `.exe` files are not needed.
-2. Each controller installs it once, like any other font. It has the same alphabets as the original EuroScope font.
+1. Add **Radar-Font.dll** to the other plug-ins of the package. Nobody has to install anything. The code is in `plugin`.
+2. Or add only **EuroScope.ttf**, and each controller installs it once, like any other font.
 
 ## If something goes wrong
 
@@ -118,7 +125,7 @@ If none of this helps, open an **Issue** on the project page (https://github.com
 
 ## Source code
 
-The font files are in [`font`](font). `Radar-Font.bdf` has the dots of each letter and opens in any font editor.
+The font files are in [`font`](font). `Radar-Font.bdf` has the dots of each letter and opens in any font editor. The code of the plug-in is in [`plugin`](plugin).
 
 The installers are in [`installer`](installer) (NSIS). [`plugon.cpp`](installer/plugon.cpp) is what switches the plug-ins on in the EuroScope profiles.
 

@@ -45,6 +45,7 @@ Está tudo na página do projeto, nos [Releases](https://github.com/pmlgdfp/Rada
 | [`Radar-Font-Setup.exe`](https://github.com/pmlgdfp/Radar-Font/releases/latest/download/Radar-Font-Setup.exe) | Normal. Instalador em que escolhes a pasta. |
 | [`Radar-Font.zip`](https://github.com/pmlgdfp/Radar-Font/releases/latest/download/Radar-Font.zip) | Tudo numa pasta, com este manual e as licenças. |
 | [`EuroScope.ttf`](https://github.com/pmlgdfp/Radar-Font/releases/latest/download/EuroScope.ttf) | A letra com o nome que o EuroScope usa. Substitui a dele. |
+| [`Radar-Font.dll`](https://github.com/pmlgdfp/Radar-Font/releases/latest/download/Radar-Font.dll) | A letra em plugin: põe-a no EuroScope sem instalar nada no Windows. |
 | [`Radar-Font.ttf`](https://github.com/pmlgdfp/Radar-Font/releases/latest/download/Radar-Font.ttf) | A mesma letra, com nome próprio, para outros programas. |
 | [`Radar-Font.woff2`](https://github.com/pmlgdfp/Radar-Font/releases/latest/download/Radar-Font.woff2) | Para páginas da internet. |
 | [`Radar-Font.bdf`](https://github.com/pmlgdfp/Radar-Font/releases/latest/download/Radar-Font.bdf) | Para programas que usam letras de pontos. |
@@ -58,9 +59,9 @@ Está tudo na página do projeto, nos [Releases](https://github.com/pmlgdfp/Rada
 ### Normal e à mão
 
 1. Fecha o EuroScope.
-2. Botão direito em **EuroScope.ttf** (não no Radar-Font.ttf) > **Instalar para todos os utilizadores**. Se o Windows perguntar se queres substituir a que já existe, carrega em **Sim**.
+2. Botão direito em **EuroScope.ttf** (não no Radar-Font.ttf) > **Instalar**. Se o Windows perguntar se queres substituir a que já existe, carrega em **Sim**.
 3. Ou abre **Radar-Font-Setup.exe**, que faz isso por ti.
-4. Reinicia o computador (**Reiniciar**, não **Encerrar**) e abre o EuroScope.
+4. Abre o EuroScope. Se a letra ainda for a antiga, reinicia o computador (**Reiniciar**, não **Encerrar**).
 
 ### Tirar
 
@@ -101,10 +102,16 @@ Em **Definições** > **Personalização** > **Tipos de letra**, apaga a letra. 
 1. Abre o radar e olha para um zero: não pode ter traço no meio.
 2. Se as etiquetas não mudarem, usa também o projeto **Radar-Labels**.
 
+### Em plugin, sem instalar a letra
+
+1. Copia o **Radar-Font.dll** para a pasta dos plugins, por exemplo `LPPC\Plugins`.
+2. No EuroScope: **OTHER SET** > **Plug-ins** > **Load** e escolhe o ficheiro.
+3. Aparece a mensagem **Radar Font: Loaded.** As etiquetas, o TopSky e o Ground Radar passam a usar esta letra.
+
 ### Para o package de uma vACC
 
-1. Junta só o **EuroScope.ttf** ao package. Não são precisos os `.exe`.
-2. Cada controlador instala-o uma vez, como qualquer outra letra. Tem os mesmos alfabetos que a original do EuroScope.
+1. Junta o **Radar-Font.dll** com os outros plugins do package. Assim ninguém tem de instalar nada. O código está em `plugin`.
+2. Ou junta só o **EuroScope.ttf**, e cada controlador instala-o uma vez, como qualquer outra letra.
 
 ## Se algo correr mal
 
@@ -118,7 +125,7 @@ Se nada disto resolver, abre um **Issue** na página do projeto (https://github.
 
 ## Código
 
-Os ficheiros da letra estão em [`font`](font). O `Radar-Font.bdf` tem os pontos de cada letra e abre-se em qualquer editor de letras.
+Os ficheiros da letra estão em [`font`](font). O `Radar-Font.bdf` tem os pontos de cada letra e abre-se em qualquer editor de letras. O código do plugin está em [`plugin`](plugin).
 
 Os instaladores estão em [`installer`](installer) (NSIS). O [`plugon.cpp`](installer/plugon.cpp) é o que liga os plugins nos perfis do EuroScope.
 
