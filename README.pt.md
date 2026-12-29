@@ -13,7 +13,7 @@ Uma letra de radar para o EuroScope.
 ## Instalar e usar, em resumo
 
 1. Descarrega [`Radar-Font-Quick.exe`](https://github.com/pmlgdfp/Radar-Font/releases/latest/download/Radar-Font-Quick.exe), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
-2. Quando disser **Feito**, abre o EuroScope. Se a letra não mudar, reinicia o computador.
+2. Quando disser **Feito**, a letra nova já está em uso: abre o EuroScope. Se te pedir para reiniciar o computador, usa **Reiniciar** e não **Encerrar**.
 3. Abre o radar e olha para um zero: não pode ter traço no meio.
 
 Também há o instalador normal, o `.zip` e os ficheiros soltos: está tudo em [Instalar](#instalar).
@@ -53,14 +53,14 @@ Está tudo na página do projeto, nos [Releases](https://github.com/pmlgdfp/Rada
 
 1. Fecha o EuroScope.
 2. Dá dois cliques em **Radar-Font-Quick.exe** e aceita o pedido de permissão do Windows. Se o Windows disser «O Windows protegeu o PC», clica em **Mais informações** e depois em **Executar mesmo assim**: o programa não tem uma assinatura paga.
-3. Quando disser **Feito**, abre o EuroScope. Se a letra não mudar, reinicia o computador.
+3. Quando disser **Feito**, a letra nova já está em uso: abre o EuroScope. Se te pedir para reiniciar o computador, usa **Reiniciar** e não **Encerrar**.
 
 ### Normal e à mão
 
 1. Fecha o EuroScope.
-2. Abre **Radar-Font-Setup.exe**. Ou, à mão: botão direito em **EuroScope.ttf** > **Instalar para todos os utilizadores**.
+2. Abre **Radar-Font-Setup.exe**. Ou, à mão: botão direito em **EuroScope.ttf** (não no Radar-Font.ttf) > **Instalar para todos os utilizadores**.
 3. Se o Windows perguntar se queres substituir a letra que já existe, carrega em **Sim**.
-4. Abre o EuroScope. Se a letra não mudar, reinicia o computador.
+4. Reinicia o computador (**Reiniciar**, não **Encerrar**) e abre o EuroScope.
 
 ### Tirar
 
@@ -105,6 +105,7 @@ Em **Definições** > **Personalização** > **Tipos de letra**, apaga a letra. 
 
 | Problema | O que fazer |
 |---|---|
+| A letra não mudou. | Abre outra vez o **Radar-Font-Quick.exe**: no fim diz se a letra nova está em uso. Se a instalaste à mão, tem de ser o **EuroScope.ttf**, para todos os utilizadores; o **Radar-Font.ttf** é para outros programas e o EuroScope não o usa. |
 | O Windows não deixa abrir o ficheiro. | Botão direito no ficheiro > **Propriedades** > visto em **Desbloquear** > **OK**. |
 
 Se nada disto resolver, abre um **Issue** na página do projeto (https://github.com/pmlgdfp/Radar-Font/issues).
@@ -114,6 +115,8 @@ Se nada disto resolver, abre um **Issue** na página do projeto (https://github.
 Os ficheiros da letra estão em [`font`](font). O `Radar-Font.bdf` tem os pontos de cada letra e abre-se em qualquer editor de letras.
 
 Os instaladores estão em [`installer`](installer) (NSIS). O [`plugon.cpp`](installer/plugon.cpp) é o que liga os plugins nos perfis do EuroScope.
+
+O [`fontset.cpp`](installer/fontset.cpp) é o que instala a letra e confirma que é a que o Windows usa.
 
 ## Licença
 

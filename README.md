@@ -13,7 +13,7 @@ A radar font for EuroScope.
 ## Install and use, in short
 
 1. Download [`Radar-Font-Quick.exe`](https://github.com/pmlgdfp/Radar-Font/releases/latest/download/Radar-Font-Quick.exe), close EuroScope and double-click it. It installs everything by itself.
-2. When it says **Done**, open EuroScope. If the font does not change, restart the computer.
+2. When it says **Done**, the new font is already in use: open EuroScope. If it asks you to restart the computer, use **Restart** and not **Shut down**.
 3. Open the radar and look at a zero: it must not have a line inside.
 
 There is also the normal installer, the `.zip` and the single files: see [Installation](#installation).
@@ -53,14 +53,14 @@ Everything is on the project page, in [Releases](https://github.com/pmlgdfp/Rada
 
 1. Close EuroScope.
 2. Double-click **Radar-Font-Quick.exe** and accept the permission request of Windows. If Windows says “Windows protected your PC”, click **More info** and then **Run anyway**: the program does not have a paid signature.
-3. When it says **Done**, open EuroScope. If the font does not change, restart the computer.
+3. When it says **Done**, the new font is already in use: open EuroScope. If it asks you to restart the computer, use **Restart** and not **Shut down**.
 
 ### The normal way and by hand
 
 1. Close EuroScope.
-2. Open **Radar-Font-Setup.exe**. Or, by hand: right-click **EuroScope.ttf** > **Install for all users**.
+2. Open **Radar-Font-Setup.exe**. Or, by hand: right-click **EuroScope.ttf** (not Radar-Font.ttf) > **Install for all users**.
 3. If Windows asks whether to replace the existing font, press **Yes**.
-4. Open EuroScope. If the font does not change, restart the computer.
+4. Restart the computer (**Restart**, not **Shut down**) and open EuroScope.
 
 ### Removing
 
@@ -105,6 +105,7 @@ In **Settings** > **Personalization** > **Fonts**, delete the font. Installing E
 
 | Problem | What to do |
 |---|---|
+| The font did not change. | Open **Radar-Font-Quick.exe** again: at the end it says whether the new font is in use. If you installed it by hand, it has to be **EuroScope.ttf**, for all users; **Radar-Font.ttf** is for other programs and EuroScope does not use it. |
 | Windows does not let you open the file. | Right-click the file > **Properties** > tick **Unblock** > **OK**. |
 
 If none of this helps, open an **Issue** on the project page (https://github.com/pmlgdfp/Radar-Font/issues).
@@ -114,6 +115,8 @@ If none of this helps, open an **Issue** on the project page (https://github.com
 The font files are in [`font`](font). `Radar-Font.bdf` has the dots of each letter and opens in any font editor.
 
 The installers are in [`installer`](installer) (NSIS). [`plugon.cpp`](installer/plugon.cpp) is what switches the plug-ins on in the EuroScope profiles.
+
+[`fontset.cpp`](installer/fontset.cpp) is what installs the font and checks that it is the one Windows uses.
 
 ## Licence
 
