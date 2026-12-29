@@ -58,13 +58,13 @@ Está tudo na página do projeto, nos [Releases](https://github.com/pmlgdfp/Rada
 ### Normal e à mão
 
 1. Fecha o EuroScope.
-2. Abre **Radar-Font-Setup.exe**. Ou, à mão: botão direito em **EuroScope.ttf** (não no Radar-Font.ttf) > **Instalar para todos os utilizadores**.
-3. Se o Windows perguntar se queres substituir a letra que já existe, carrega em **Sim**.
+2. Botão direito em **EuroScope.ttf** (não no Radar-Font.ttf) > **Instalar para todos os utilizadores**. Se o Windows perguntar se queres substituir a que já existe, carrega em **Sim**.
+3. Ou abre **Radar-Font-Setup.exe**, que faz isso por ti.
 4. Reinicia o computador (**Reiniciar**, não **Encerrar**) e abre o EuroScope.
 
 ### Tirar
 
-Em **Definições** > **Personalização** > **Tipos de letra**, apaga a letra. Ao reinstalares o EuroScope volta a original.
+Em **Definições** > **Personalização** > **Tipos de letra**, apaga a letra. Ao abrires o EuroScope pelo atalho dele, ou ao reinstalá-lo, volta a original.
 
 ## No radar
 
@@ -101,11 +101,17 @@ Em **Definições** > **Personalização** > **Tipos de letra**, apaga a letra. 
 1. Abre o radar e olha para um zero: não pode ter traço no meio.
 2. Se as etiquetas não mudarem, usa também o projeto **Radar-Labels**.
 
+### Para o package de uma vACC
+
+1. Junta só o **EuroScope.ttf** ao package. Não são precisos os `.exe`.
+2. Cada controlador instala-o uma vez, como qualquer outra letra. Tem os mesmos alfabetos que a original do EuroScope.
+
 ## Se algo correr mal
 
 | Problema | O que fazer |
 |---|---|
-| A letra não mudou. | Abre outra vez o **Radar-Font-Quick.exe**: no fim diz se a letra nova está em uso. Se a instalaste à mão, tem de ser o **EuroScope.ttf**, para todos os utilizadores; o **Radar-Font.ttf** é para outros programas e o EuroScope não o usa. |
+| A letra não mudou, sai grossa ou aparecem duas EuroScope em `C:\Windows\Fonts`. | Aparecerem duas não faz mal. Dá dois cliques na **EuroScope** dessa pasta: a desta página diz **Version 8.00**. Se só vires outra versão, fecha o EuroScope e instala outra vez o **EuroScope.ttf** daqui. As versões anteriores não tinham o que o Windows precisa de ver na letra para a escolher e para usar os desenhos finos. |
+| Instalei o Radar-Font.ttf e nada mudou. | Esse é para outros programas. O EuroScope só usa o **EuroScope.ttf**. |
 | O Windows não deixa abrir o ficheiro. | Botão direito no ficheiro > **Propriedades** > visto em **Desbloquear** > **OK**. |
 
 Se nada disto resolver, abre um **Issue** na página do projeto (https://github.com/pmlgdfp/Radar-Font/issues).
